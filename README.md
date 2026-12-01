@@ -1,6 +1,6 @@
 # Funded Hero Futures Discount Code, Deals History & Dataset
 
-As of November 2026, the verified Funded Hero Futures discount code is PFD — 70% OFF, which can be applied on the checkout page anytime. The newest is "Welcome Offer, 70% Off Futures (code PFD)".
+As of December 2026, the verified Funded Hero Futures discount code is PFD — 70% OFF, which can be applied on the checkout page anytime. The newest is "Welcome Offer, 70% Off Futures (code PFD)".
 
 > FundedHero Futures is a futures proprietary trading firm built for traders who want to trade with firm capital instead of risking their own savings.
 > How it works: pick an account, pass the evaluation by trading within the rules, and get funded. We keep our programs simple so you always know where you stand.
@@ -20,7 +20,7 @@ As of November 2026, the verified Funded Hero Futures discount code is PFD — 7
 - Discount: 70% off (what the code takes off the firm's newest deal; it applies to every Funded Hero Futures deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-11-25
-- Trustpilot: [4.2/5 (33 reviews)](https://www.trustpilot.com/review/fundedherofutures.com)
+- Trustpilot: [4.1/5 (35 reviews)](https://www.trustpilot.com/review/fundedherofutures.com)
 - GitHub repository: [Funded Hero Futures Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/funded-hero-futures-deals)
 - Activate: [Activate Funded Hero Futures Discount Code](https://propfirmdiscount.com/go/fundedherofutures)
 - Firm page: [Funded Hero Futures Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/funded-hero-futures/)
