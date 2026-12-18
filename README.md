@@ -2,17 +2,7 @@
 
 As of December 2026, the verified Funded Hero Futures discount code is PFD — 70% OFF, which can be applied on the checkout page anytime. The newest is "70% Off Hero X Futures Accounts (code PFD)".
 
-> FundedHero Futures is a futures proprietary trading firm built for traders who want to trade with firm capital instead of risking their own savings.
-> How it works: pick an account, pass the evaluation by trading within the rules, and get funded. We keep our programs simple so you always know where you stand.
-> Our programs:
-> - Hero ZERO - available as a 1-Step or 2-Step evaluation
-> - Hero ONE - available as a 1-Step or 2-Step evaluation
-> - Hero Live - one clear rule set
-> Trade your way: accounts run on Volumetrica and can also be traded through TradingView, so you can use the charts and tools you already know.
-> Support that shows up: reach our team through live chat on fundedherofutures.com or join the FundedHero Futures community on Discord to connect with other traders, get updates and ask questions.
-> FundedHero Futures is part of the FundedHero family. Whether you are taking your first evaluation or scaling up, our goal is to give futures traders a fair, transparent path to funding.
-> We read every review on Trustpilot. If you have traded with us, we would love to hear about your experience - good or bad - so we can keep improving.
-> Visit fundedherofutures.com to see current plans and pricing.
+> Futures traders can work through the Funded Hero Futures range on this page, starting with company information, contact details and trader reviews before the regular fee table by account type and size. Hero ZERO and Hero ONE evaluations in one-step and two-step forms sit alongside Hero X and Hero Live, with drawdown, consistency, profit split and payout rules set out for each plan. Current deals and discount codes are listed on the separate Funded Hero Futures deals page.
 >
 > — Funded Hero Futures, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/fundedherofutures.com)
 
