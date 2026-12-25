@@ -1,6 +1,6 @@
 # Funded Hero Futures Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Funded Hero Futures discount code is PFD — 70% OFF, which can be applied on the checkout page anytime. The newest is "$50K Account Giveaway, 1 Winner (code PFD)".
+As of December 2026, the verified Funded Hero Futures discount code is PFD — 65% OFF, which can be applied on the checkout page anytime. The newest is "$50K Account Giveaway, 1 Winner (code PFD)".
 
 > FundedHero Futures is a futures proprietary trading firm built for traders who want to trade with firm capital instead of risking their own savings.
 > How it works: pick an account, pass the evaluation by trading within the rules, and get funded. We keep our programs simple so you always know where you stand.
@@ -17,7 +17,7 @@ As of December 2026, the verified Funded Hero Futures discount code is PFD — 7
 > — Funded Hero Futures, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/fundedherofutures.com)
 
 - Code: PFD
-- Discount: 70% off (what the code takes off the firm's newest deal; it applies to every Funded Hero Futures deal, whatever form that deal is stated in)
+- Discount: 65% off (what the code takes off the firm's newest deal; it applies to every Funded Hero Futures deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-12-23
 - Trustpilot: [3.9/5 (53 reviews)](https://www.trustpilot.com/review/fundedherofutures.com)
@@ -40,7 +40,7 @@ As of December 2026, the verified Funded Hero Futures discount code is PFD — 7
 
 **What is the Funded Hero Futures discount code?**
 
-PFD. It is verified by PropFirmDiscount.com and takes 70% off Funded Hero Futures challenges and accounts.
+PFD. It is verified by PropFirmDiscount.com and takes 65% off Funded Hero Futures challenges and accounts.
 
 **Does the Funded Hero Futures discount code expire?**
 
@@ -61,7 +61,7 @@ Total deals tracked: **15**
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
 | 2026-12-23 | Funded Hero Futures: $50K Account Giveaway, 1 Winner (code PFD) | $50K Account Giveaway | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-50k-account-giveaway/) |
-| 2026-12-17 | Funded Hero Futures: 70% Off Hero X Futures Accounts (code PFD) | 70% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-70-off-hero-x-christmas/) |
+| 2026-12-17 | Funded Hero Futures: 70% Off Hero X Futures Accounts (code PFD) | 70% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-70-off-hero-x-christmas/) |
 | 2026-11-25 | Funded Hero Futures: Welcome Offer, 70% Off Futures (code PFD) | 70% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-welcome-offer-70-off-futures-accounts/) |
 | 2026-09-25 | Funded Hero Futures: 55% Off Challenge Pricing Plus BOGO Account (code PFD) | 55% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-55-off-bogo/) |
 | 2026-09-10 | Funded Hero Futures: 70% Discount on 10k to 100k Instant Account Initial Entry Pricing (code PFD) | 70% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-70-off-10k-100k-instant-accounts/) |
