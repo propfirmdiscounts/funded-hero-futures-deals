@@ -30,7 +30,7 @@ As of December 2026, the verified Funded Hero Futures discount code is PFD — 7
 ## Latest Funded Hero Futures deal: $50K Account Giveaway, 1 Winner (code PFD)
 
 - Published: 2026-12-23
-- Offer ends: Limited time
+- Offer ends: Ended
 - Offer: $50K Account Giveaway
 - Scope: Giveaway Entry, 1 Winner, $50K Account
 - Code: PFD
@@ -48,7 +48,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Funded Hero Futures deal?**
 
-**$50K Account Giveaway, 1 Winner (code PFD)** — published 2026-12-23. Offer ends: Limited time. The offer is $50K Account Giveaway.
+**$50K Account Giveaway, 1 Winner (code PFD)** — published 2026-12-23. Offer ends: Ended. The offer is $50K Account Giveaway.
 
 ---
 
@@ -60,7 +60,7 @@ Total deals tracked: **15**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-23 | Funded Hero Futures: $50K Account Giveaway, 1 Winner (code PFD) | $50K Account Giveaway | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-50k-account-giveaway/) |
+| 2026-12-23 | Funded Hero Futures: $50K Account Giveaway, 1 Winner (code PFD) | $50K Account Giveaway | Ended | — | [View Deal](https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-50k-account-giveaway/) |
 | 2026-12-17 | Funded Hero Futures: 70% Off Hero X Futures Accounts (code PFD) | 70% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-70-off-hero-x-christmas/) |
 | 2026-11-25 | Funded Hero Futures: Welcome Offer, 70% Off Futures (code PFD) | 70% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-welcome-offer-70-off-futures-accounts/) |
 | 2026-09-25 | Funded Hero Futures: 55% Off Challenge Pricing Plus BOGO Account (code PFD) | 55% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-55-off-bogo/) |
